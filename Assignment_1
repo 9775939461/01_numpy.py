@@ -1,0 +1,21 @@
+#1.Write a NumPy program to create a 5×5 matrix with values 1,2,3,…,25.
+# import numpy as np
+# matrix = np.arange(1,26).reshape(5,5)
+# print(matrix)
+
+#2.Generate a 4×4 identity matrix using NumPy.
+# import numpy as np
+# identity_matrix = np.eye(4)
+# print(identity_matrix)
+
+#3.Create a 1D array of numbers from 100 to 200 with step size 10.
+# import numpy as np
+# array_1D = np.arange(100,201,10)
+# print(array_1D)
+
+#Q.4 Generate a random 3×3 matrix and find its determinant.
+import numpy as np
+matrix_3x3=np.random.randint(3,3)
+print(matrix_3x3)
+determent = np.linalg.det(matrix_3x3)
+print(determent)
